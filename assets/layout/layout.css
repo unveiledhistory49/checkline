@@ -457,6 +457,16 @@ h1.ly-locked { white-space: nowrap; text-wrap: nowrap; }
 @media (min-width: 640px) {
   .hero--film .hero__over .btn--secondary { background: color-mix(in oklab, var(--p-inv-ink) 20%, var(--p-inv-bg)); border-color: color-mix(in oklab, var(--p-inv-ink) 60%, transparent); color: var(--p-inv-ink); }
 }
+/* the page is a stack of screens: a hairline between them, so it never reads as
+   one long run (the sand ground is the same throughout, and nothing else marks
+   where one section ends and the next begins) */
+main > :is(section, .section) + :is(section, .section) { border-top: 1px solid color-mix(in oklab, var(--p-ink) 35%, transparent); }
+/* a peek row is a control, not plain text: the pointer, and an arrow after every
+   name. The skill hides its dot on phones and shows it only on the row in view,
+   so on a phone the rows read as dead text. */
+[data-peek-to] { cursor: pointer; }
+[data-peek-to] .rows__name::after { content: "→"; display: inline-block; width: auto; height: auto; margin-left: var(--s-2); vertical-align: baseline;
+  border-radius: 0; background: none; opacity: 1; color: var(--accent); }
 .ly-play { position: absolute; z-index: 2; left: var(--s-6); bottom: var(--s-6); display: inline-flex; align-items: center; gap: var(--s-4);
            padding: 0; border: 0; background: none; color: #fff; cursor: pointer; font: 500 var(--t-lead)/1.2 var(--font-text); text-align: left; }
 .ly-play__disc { display: grid; place-items: center; width: 64px; height: 64px; border-radius: 50%; background: #fff; color: #111; flex: none;
