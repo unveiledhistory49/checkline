@@ -1,18 +1,18 @@
 <!doctype html>
 <!-- type: service
      deal: hero film, nav nav-centre, close close-type, footer footer-dark, rhythm space, buttons tonal, mark initial, grounds none
-     moments: pinned-chapters on #how
-     The page is a stack of screens (layout-v4.md): the hero alone on the first, every other section
-     and the footer exactly one or two, its h2 first. -->
+     The page is three things: who we are (the hero, with the film), what we do
+     (identify, strategize, plan, implement), and how to contact us. No demos,
+     no free tests, no past work. -->
 <html lang="en" data-type="service" data-radius="soft" data-buttons="tonal" data-motion>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Checkline: we take the repetitive work off your business</title>
-<meta name="description" content="Any repetitive job your team does by hand, we set up to happen by itself. Tell us the job that eats your team's time. The first one is free.">
+<title>Checkline: AI automation for businesses</title>
+<meta name="description" content="We are an AI automation company for businesses. We find where automation will help, plan it, and build it.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Checkline: we take the repetitive work off your business">
-<meta property="og:description" content="Tell us the job that eats your team's time. The first one is free.">
+<meta property="og:title" content="Checkline: AI automation for businesses">
+<meta property="og:description" content="We find where automation will help, plan it, and build it. Get in touch.">
 <meta property="og:image" content="share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -45,9 +45,6 @@
 <script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
 <script src="assets/backgrounds/backgrounds.js"></script>
 <script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
-<link rel="modulepreload" href="assets/moments/moments.js">
-<link rel="modulepreload" href="assets/moments/lib.js">
-<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js">
 </head>
 <body>
 <header class="nav nav--centre">
@@ -56,13 +53,10 @@
     <a class="nav__logo" href="#top"><span class="mark mark--initial" aria-hidden="true">C</span>Checkline</a>
     <nav class="nav__links" aria-label="Main">
       <div class="nav__item"><a class="nav__link" href="#what">What we do</a></div>
-      <div class="nav__item"><a class="nav__link" href="#how">How it works</a></div>
-      <div class="nav__item"><a class="nav__link" href="#work">Past work</a></div>
-      <div class="nav__item"><a class="nav__link" href="#freecheck">Free test</a></div>
-      <div class="nav__item"><a class="nav__link" href="#questions">Questions</a></div>
+      <div class="nav__item"><a class="nav__link" href="#contact">Contact us</a></div>
     </nav>
     <div class="nav__actions">
-      <a class="btn btn--primary" href="#freecheck">Try your first job free</a>
+      <a class="btn btn--primary" href="#contact">Get in touch</a>
     </div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
       <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -78,10 +72,10 @@
         <img src="assets/img/poster-video1.jpg" alt="Stacks of supplier bills for fuel, parts and vendor, with the words Stop overpaying supplier bills" fetchpriority="high" data-source="client" data-subject="bill-checking film">
         <div class="hero__over">
           <div>
-            <h1 id="hero-h">Any repetitive job your team does by hand, we set up to happen by itself.</h1>
-            <p class="hero__lead">We work with businesses to take routine office work off their staff's desk. Watch the short film to see one example of how we do this for supplier bills.</p>
+            <h1 id="hero-h">We are an AI automation company for businesses.</h1>
+            <p class="hero__lead">We help businesses set up AI automation. We first find out what kind of business you are and where automation will help, then we plan it and build it.</p>
             <div class="btn-row">
-              <a class="btn btn--primary" href="#freecheck">Try your first job free<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+              <a class="btn btn--primary" href="#contact">Get in touch<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
               <a class="btn btn--secondary" href="https://wa.me/2349074546850">Chat on WhatsApp</a>
             </div>
           </div>
@@ -96,96 +90,22 @@
 
   <section class="section" id="what" aria-labelledby="what-h">
     <div class="wrap">
-      <div class="section-head"><h2 id="what-h">What we do</h2><p>If your staff does the same task every day or every week, it does not need to eat up their hours. We set up routine work to run on its own. <a class="link" href="#freecheck">Tell us the job that eats your team's time.</a></p></div>
+      <div class="section-head"><h2 id="what-h">What we do</h2><p>We help businesses set up AI automation. We first find out what kind of business you are and where automation will help, then we strategize, plan, and implement it.</p></div>
       <ul class="rows">
-        <li><a class="link rows__name" href="#freecheck">Checking documents against agreed terms</a></li>
-        <li><a class="link rows__name" href="#freecheck">Turning meeting notes into priced work</a></li>
-        <li><a class="link rows__name" href="#freecheck">Watching for price changes</a></li>
-        <li><a class="link rows__name" href="#freecheck">Answering customer questions</a></li>
-        <li><a class="link rows__name" href="#freecheck">Anything else your team does over and over</a></li>
+        <li><span class="rows__name">1. Identify</span><p>We learn what kind of business you are and where automation will help most.</p></li>
+        <li><span class="rows__name">2. Strategize</span><p>We work out the best way to use automation in your business.</p></li>
+        <li><span class="rows__name">3. Plan</span><p>We agree on what to build and how it will work.</p></li>
+        <li><span class="rows__name">4. Implement</span><p>We build it and set it up for your team.</p></li>
       </ul>
     </div>
   </section>
 
-
-  <!-- pinned-chapters (references/moments.md): the section is the host, two screens tall (--h: 2); 3 steps,
-       a title, a line and one picture each (the pictures are from the bill-checking film, one example);
-       moment.js holds it while the steps open one at a time -->
-  <section class="section" id="how" style="--h: 2" data-moment="pinned-chapters" aria-labelledby="how-h">
-    <div class="wrap mo-pc__grid">
-      <div class="mo-pc__text">
-        <h2 id="how-h">How it works</h2>
-        <p class="t-lead">Three steps. The first job is free to try. The pictures show the bill check, one job we built.</p>
-        <ol class="mo-pc__steps">
-          <li class="mo-pc__step">
-            <h3>Tell us the job</h3>
-            <p>Send a short note about the repetitive task slowing your team down.</p>
-            <figure class="mo-pc__visual"><img src="assets/img/step-1.jpg" alt="A supplier bill for 520,000 naira beside the approved LPO for 480,000 naira" width="1920" height="1080" data-source="client" data-subject="bill and agreed price"></figure>
-          </li>
-          <li class="mo-pc__step">
-            <h3>We set it up</h3>
-            <p>We build a working version using a small sample of your real work.</p>
-            <figure class="mo-pc__visual"><img src="assets/img/step-2.jpg" alt="A bill checked line by line against the LPO, with a 40,000 naira gap circled" width="1778" height="1000" data-source="client" data-subject="line-by-line check"></figure>
-          </li>
-          <li class="mo-pc__step">
-            <h3>You see it working</h3>
-            <p>You test the result yourself. The first job is free to try.</p>
-            <figure class="mo-pc__visual"><img src="assets/img/step-3.jpg" alt="The 40,000 naira gap flagged and sent to your phone" width="1778" height="1000" data-source="client" data-subject="check result"></figure>
-          </li>
-        </ol>
-      </div>
-      <div class="mo-pc__visuals frame"></div>
-    </div>
-  </section>
-
-  <section class="section" id="work" aria-labelledby="work-h">
-    <div class="wrap">
-      <div class="section-head"><h2 id="work-h">Past work</h2><p>These are four jobs we have already built, not a fixed menu, just examples of what is possible. Each one starts with a free test.</p></div>
-      <div class="grid grid--top fill" data-peek>
-        <ul class="rows span-6">
-          <li data-peek-to="bills" tabindex="0"><span class="rows__name">Supplier-bill checking</span><p>Bills checked against agreed prices. Overcharges, maths errors and duplicate charges caught before you pay.</p><a class="link rows__value" href="#freecheck">Free check on 2 bills</a></li>
-          <li data-peek-to="proposals" tabindex="0"><span class="rows__name">Meeting notes to proposals</span><p>Meeting notes turned into proposals priced properly, so no work slips in for free.</p><a class="link rows__value" href="#freecheck">Free sample proposal</a></li>
-          <li data-peek-to="competitors" tabindex="0"><span class="rows__name">Competitor price watch</span><p>An alert the same day a competitor changes prices.</p><a class="link rows__value" href="#freecheck">Free live sample alert</a></li>
-          <li data-peek-to="customers" tabindex="0"><span class="rows__name">Customer questions</span><p>Every customer question answered on time, without hiring extra staff.</p><a class="link rows__value" href="#freecheck">Free live test on 10 questions</a></li>
-        </ul>
-        <div class="frame frame--photo frame--fill span-6 start-7">
-          <img class="frame__img" data-peek-for="bills" src="assets/img/peek-bills.jpg" alt="Stacks of supplier bills for fuel, parts and vendor, with a pin on the parts stack" width="1920" height="1080" data-source="client" data-subject="bill checking">
-          <img class="frame__img" data-peek-for="proposals" src="assets/img/poster-video2.jpg" alt="Messy meeting notes beside a blank proposal page" width="1920" height="1080" data-source="client" data-subject="proposal pricing" hidden>
-          <img class="frame__img" data-peek-for="competitors" src="assets/img/poster-video3.jpg" alt="Your shop at 50,000 naira beside a rival shop at 42,000 naira promo" width="1920" height="1080" data-source="client" data-subject="competitor prices" hidden>
-          <img class="frame__img" data-peek-for="customers" src="assets/img/poster-video4.jpg" alt="An inbox with 40 new customer questions, one marked VIP angry customer" width="1920" height="1080" data-source="client" data-subject="customer questions" hidden>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="questions" aria-labelledby="questions-h">
+  <section class="section" id="contact" aria-labelledby="contact-h">
     <div class="wrap">
       <div class="grid grid--top">
         <div class="span-5">
-          <h2 id="questions-h">Questions</h2>
-          <hr>
-          <p><a class="link" href="mailto:debelucharles@gmail.com">Email us</a></p>
-          <p>Ask us anything, and we reply by email.</p>
-        </div>
-        <div class="span-6 start-7">
-          <div class="faq">
-            <div class="faq__item"><h3>What do you need from us?</h3><p>Just a short explanation of the job and a small sample of the real files or messages your team handles.</p></div>
-            <div class="faq__item"><h3>What does it cost?</h3><p>The first test is free. After you see it working, we agree on a fair fee based on the job.</p></div>
-            <div class="faq__item"><h3>How long does it take?</h3><p>Once you share your sample, we get your first working test ready quickly so you are not kept waiting.</p></div>
-            <div class="faq__item"><h3>What if the job is not one of the four above?</h3><p>That is fine. Those four are only past work. If your staff does it over and over, tell us about it.</p></div>
-            <div class="faq__item"><h3>Do you meet in person?</h3><p>Yes. We are based in Lagos and happy to come to your office to discuss the job or show you how it works.</p></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="freecheck" aria-labelledby="freecheck-h">
-    <div class="wrap">
-      <div class="grid grid--top">
-        <div class="span-5">
-          <h2 id="freecheck-h">Your first job is free</h2>
-          <p>Your first job is free to try, no payment, no commitment. Send your details and we reply by email.</p>
+          <h2 id="contact-h">Contact us</h2>
+          <p>Tell us about your business and we will reply by email.</p>
           <p>WhatsApp <a class="link" href="https://wa.me/2349074546850">09074546850</a></p>
           <p><a class="link" href="mailto:debelucharles@gmail.com">debelucharles@gmail.com</a></p>
         </div>
@@ -200,10 +120,10 @@
             <div class="field"><label for="f-company">Company</label>
               <input id="f-company" name="company" type="text" autocomplete="organization" required aria-describedby="f-company-err">
               <p class="field__error" id="f-company-err" hidden>Write your company name.</p></div>
-            <div class="field"><label for="f-message">What repetitive job eats your team's time?</label>
+            <div class="field"><label for="f-message">Tell us about your business</label>
               <textarea id="f-message" name="message" rows="4" required aria-describedby="f-message-err"></textarea>
-              <p class="field__error" id="f-message-err" hidden>Write the job that eats your team's time.</p></div>
-            <div class="btn-row"><button class="btn btn--primary" type="submit">Try your first job free</button></div>
+              <p class="field__error" id="f-message-err" hidden>Tell us about your business.</p></div>
+            <div class="btn-row"><button class="btn btn--primary" type="submit">Send us a message</button></div>
             <p class="form__status" role="status" data-form-status></p>
             <p class="t-small muted">We reply by email.</p>
           </form>
@@ -213,24 +133,19 @@
   </section>
 </main>
 
-<footer class="footer closing footer--dark ground-inverse" id="contact" aria-labelledby="close-h">
+<footer class="footer closing footer--dark ground-inverse" aria-labelledby="footer-h">
   <div class="wrap">
-    <div class="closing__cta close--type">
-      <div class="section-head"><h2 id="close-h">The first job is free.</h2><p class="t-lead">Tell us the job that eats your team's time. The first one is free to try.</p></div>
-      <a class="btn btn--primary btn--xl btn--wide" href="#freecheck">Try your first job free<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
-    </div>
     <div class="closing__links">
       <div class="grid">
         <div class="span-6 stack-5">
           <a class="footer__mark" href="#top"><span class="mark mark--initial" aria-hidden="true">C</span>Checkline</a>
-          <p class="footer__lede">We take the repetitive work off your business.</p>
+          <p class="footer__lede" id="footer-h">AI automation for businesses.</p>
         </div>
-        <div class="span-3 start-7 footer__col"><h4>Past work</h4><ul><li><a href="#what">What we do</a></li><li><a href="#how">How it works</a></li><li><a href="#work">Past work</a></li><li><a href="#questions">Questions</a></li></ul></div>
-        <div class="span-3 footer__col"><h4>Contact</h4><ul><li><a href="mailto:debelucharles@gmail.com">Email us</a></li><li><a href="https://wa.me/2349074546850">WhatsApp</a></li><li><a href="#freecheck">Free test</a></li></ul></div>
+        <div class="span-3 start-7 footer__col"><h4>What we do</h4><ul><li><a href="#what">What we do</a></li></ul></div>
+        <div class="span-3 footer__col"><h4>Contact</h4><ul><li><a href="mailto:debelucharles@gmail.com">Email us</a></li><li><a href="https://wa.me/2349074546850">WhatsApp</a></li><li><a href="#contact">Contact us</a></li></ul></div>
       </div>
       <div class="footer__legal">
         <span>&copy; 2026 Checkline</span>
-        <a class="credits" href="credits.html">Photographs via Wikimedia Commons</a>
       </div>
     </div>
   </div>
