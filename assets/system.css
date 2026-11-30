@@ -269,6 +269,12 @@ main > :is(section, .section).g2 > :is(.wrap, .container) > :is(.group, .fill) {
   :where(main > :is(section, .section):not(.hero, .section--hero):has(> :is(.wrap, .container)), footer.closing) {
     display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr; grid-auto-rows: auto;
   }
+  /* the 1fr grid above does NOT grow: a section whose .wrap holds a shrinkable fill
+     (flex: 1 1 0, min-height: 0) collapses to its min-height while its content runs
+     past it, under the next section's heading (390px: the services rows and
+     photograph under "How the free check works"). Block layout grows with the
+     content; the min-height above still keeps a short section a screen tall. */
+  main > :is(section, .section):not(.hero, .section--hero), footer.closing { display: block; }
   main > :is(section, .section):not(.hero, .section--hero) > :is(.wrap, .container), footer.closing > .wrap { height: auto; }
   main > :is(section, .section).g2m, footer.closing.g2m { --hm: 2; }
   main > :is(section, .section).g2m > :is(.wrap, .container), footer.closing.g2m > .wrap { display: grid; grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); row-gap: calc(var(--padt) + var(--padb) + var(--bar)); }

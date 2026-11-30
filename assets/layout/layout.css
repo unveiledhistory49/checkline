@@ -443,6 +443,19 @@ h1.ly-locked { white-space: nowrap; text-wrap: nowrap; }
   .hero__over { padding: var(--s-3); }
   .hero__over > :first-child { padding: var(--s-5); }
   .hero--film .hero__media { min-height: 0; }
+  /* a phone stacks the film: the poster is a 16:9 frame on top and the play
+     control, the words and the buttons sit below it — the poster is never a
+     sliver behind the headline box */
+  main > :is(.hero, .section--hero).hero--film { min-height: 0; }
+  .hero--film .hero__media { display: block; }
+  .hero--film .hero__media > img { position: static; height: auto; aspect-ratio: 16 / 9; }
+  /* the play control runs the full width like the buttons under it */
+  .hero--film .ly-play { width: 100%; }
+}
+/* the second action on the headline box (desktop): a sand fill at 20% over the
+   cobalt, so it stands off the box — the tonal 8% fill reads 1.21:1, as switched off */
+@media (min-width: 640px) {
+  .hero--film .hero__over .btn--secondary { background: color-mix(in oklab, var(--p-inv-ink) 20%, var(--p-inv-bg)); border-color: color-mix(in oklab, var(--p-inv-ink) 60%, transparent); color: var(--p-inv-ink); }
 }
 .ly-play { position: absolute; z-index: 2; left: var(--s-6); bottom: var(--s-6); display: inline-flex; align-items: center; gap: var(--s-4);
            padding: 0; border: 0; background: none; color: #fff; cursor: pointer; font: 500 var(--t-lead)/1.2 var(--font-text); text-align: left; }
