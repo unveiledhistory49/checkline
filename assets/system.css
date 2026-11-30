@@ -276,6 +276,12 @@ main > :is(section, .section).g2 > :is(.wrap, .container) > :is(.group, .fill) {
      content; the min-height above still keeps a short section a screen tall. */
   main > :is(section, .section):not(.hero, .section--hero), footer.closing { display: block; }
   main > :is(section, .section):not(.hero, .section--hero) > :is(.wrap, .container), footer.closing > .wrap { height: auto; }
+  /* a phone section grows with its content, so a fill inside its .wrap must
+     size to its own content too — flex: 1 1 0 with min-height: 0 contributes
+     nothing to an auto-height column, and the fill collapses to zero height
+     while its rows and photograph run past the section (the services grid
+     measured 0px tall, its photograph painting 247px past the section) */
+  main > :is(section, .section):not(.hero, .section--hero) > :is(.wrap, .container) > .fill { flex: none; min-height: auto; }
   main > :is(section, .section).g2m, footer.closing.g2m { --hm: 2; }
   main > :is(section, .section).g2m > :is(.wrap, .container), footer.closing.g2m > .wrap { display: grid; grid-template-rows: minmax(0, 1fr) minmax(0, 1fr); row-gap: calc(var(--padt) + var(--padb) + var(--bar)); }
   /* stacked in one, the two groups keep the open cards' 32px, so the first group's last panel never meets
